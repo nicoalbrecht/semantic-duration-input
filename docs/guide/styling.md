@@ -48,7 +48,7 @@ This site sets them once on `:root` to follow the VitePress theme.
 
 ## Classes per part
 
-Every part takes extra classes through `ui`. They are merged with [tailwind-merge](https://github.com/dcastil/tailwind-merge), so conflicting defaults get replaced: `rounded-full` removes `rounded-md`. A `class` attribute is merged into `root` the same way.
+Every part takes extra classes through `ui`. They are merged with the defaults by [tailwind-variants](https://www.tailwind-variants.org), so conflicting Tailwind classes get replaced: `rounded-full` removes `rounded-md`. A `class` attribute is merged into `root` the same way.
 
 ```vue
 <DurationInput
@@ -85,7 +85,7 @@ root
 
 ## Unstyled
 
-`unstyled` drops all default classes. The root keeps only the `sdi` class plus whatever you pass through `ui`, `class` and the app-wide `ui` defaults. These are joined as-is, without tailwind-merge.
+`unstyled` drops all default classes. The root keeps only the `sdi` class plus whatever you pass through `ui`, `class` and the app-wide `ui` defaults. These are joined as-is, without resolving conflicts.
 
 ```vue
 <DurationInput
@@ -117,5 +117,7 @@ const { root, field, input, message } = theme({ size: 'md', variant: 'outline' }
 ```vue
 <DurationInput unstyled :ui="{ root: root(), field: field(), input: input(), message: message() }" />
 ```
+
+The `tv` you extend it with can come from tailwind-variants v3 or v4, whichever your app has installed.
 
 Because the root keeps the `group` class, the invalid state can be styled with `group-data-invalid:` classes in your theme.

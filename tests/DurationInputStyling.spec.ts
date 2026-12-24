@@ -50,6 +50,12 @@ describe('DurationInput styling', () => {
     expect(classes).not.toContain('h-9')
   })
 
+  it('replaces the default menu height with max-h-none', () => {
+    const wrapper = mount(DurationInput, { props: { presets: ['15m'], ui: { menu: 'max-h-none' } } })
+    expect(part(wrapper, 'menu').classes()).toContain('max-h-none')
+    expect(part(wrapper, 'menu').classes()).not.toContain('max-h-60')
+  })
+
   it('lets a root class override defaults', () => {
     const wrapper = mount(DurationInput, { attrs: { class: 'gap-4' } })
     expect(part(wrapper, 'root').classes()).toContain('gap-4')

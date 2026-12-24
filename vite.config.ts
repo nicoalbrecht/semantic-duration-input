@@ -61,7 +61,7 @@ export default defineConfig({
       cssFileName: fileName,
     },
     rollupOptions: {
-      external: ['vue', 'tailwind-variants', 'tailwind-merge', '@nuxt/kit', /^#/],
+      external: ['vue', 'tailwind-variants', '@nuxt/kit', /^#/],
     },
   },
 })
