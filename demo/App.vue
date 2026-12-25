@@ -224,7 +224,7 @@ const shared = ref<number | null>(90)
 
       <section class="space-y-4">
         <h2 class="text-xl font-semibold">Customizing</h2>
-        <p class="text-sm text-zinc-500"><code>ui</code> overrides (merged with tailwind-merge)</p>
+        <p class="text-sm text-zinc-500"><code>ui</code> overrides (conflicting defaults are replaced)</p>
         <DurationInput
           v-model="shared"
           preview

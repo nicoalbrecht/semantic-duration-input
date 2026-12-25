@@ -92,9 +92,9 @@ export interface DurationInputProps {
   as?: Component | string
   /** Maps the invalid state onto props of the `as` component. See the presets in `adapters`. */
   invalidProps?: InvalidPropsFn
-  /** Extra classes per part, merged with the defaults via tailwind-merge. */
+  /** Extra classes per part, merged with the defaults: conflicting Tailwind classes are replaced. */
   ui?: DurationInputUi
-  /** Drops all default classes; only `ui` and `class` are applied, without tailwind-merge. */
+  /** Drops all default classes; only `ui` and `class` are applied, joined as-is. */
   unstyled?: boolean
   /**
    * Built-in field size. With `as`, it is passed on to that component (so library values work too).
