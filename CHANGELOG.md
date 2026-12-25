@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/nicoalbrecht/semantic-duration-input/compare/v0.3.3...v0.3.4) (2026-12-25)
+
+
+### Features
+
+* upgrade tailwind-variants to v4 ([#38](https://github.com/nicoalbrecht/semantic-duration-input/issues/38)) ([81f7e41](https://github.com/nicoalbrecht/semantic-duration-input/commit/81f7e419f9a3af56d1ae993fda01ed567f3c000d))
+
 ## [0.3.3](https://github.com/nicoalbrecht/semantic-duration-input/compare/v0.3.2...v0.3.3) (2026-09-29)
 
 
